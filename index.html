@@ -1,9 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saurabh Tiwari, Forward Deployed Engineer</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Saurabh Tiwari">
+<meta property="og:title" content="Saurabh Tiwari, Forward Deployed Engineer">
+<meta property="og:description" content="I build AI agents, RAG pipelines and voice agents, and get them into production.">
+<meta property="og:url" content="https://skt329.github.io/">
+<meta property="og:image" content="https://skt329.github.io/assets/og-image.jpg">
+<meta property="og:image:secure_url" content="https://skt329.github.io/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Saurabh Tiwari, Forward Deployed Engineer at NeoAistriq">
+<meta name="image" content="https://skt329.github.io/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Saurabh Tiwari, Forward Deployed Engineer">
+<meta name="twitter:description" content="I build AI agents, RAG pipelines and voice agents, and get them into production.">
+<meta name="twitter:image" content="https://skt329.github.io/assets/og-image.jpg">
 <meta name="description" content="Saurabh Tiwari is a Forward Deployed Engineer at NeoAistriq who builds AI agents, RAG pipelines, semantic memory and voice agents, and takes them to production. Projects include NeutriAI, semantic-recall, Synth News and the senior-engineer Claude Code plugin.">
 <meta name="keywords" content="Saurabh Tiwari, Forward Deployed Engineer, AI Engineer, AI agents, Agentic AI, RAG, MCP, Voice AI, ElevenLabs, OpenAI, LLM, Next.js, Python, TypeScript, portfolio, NeutriAI, semantic-recall, senior-engineer">
 <meta name="author" content="Saurabh Tiwari">
@@ -16,19 +32,6 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="google-site-verification" content="aMv4THBog1OsvEqPcp_NwkxnC7T1Y8tkPXWa5O9g6EA">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Saurabh Tiwari">
-<meta property="og:title" content="Saurabh Tiwari, Forward Deployed Engineer">
-<meta property="og:description" content="I build AI agents, RAG pipelines and voice agents, and get them into production.">
-<meta property="og:url" content="https://skt329.github.io/">
-<meta property="og:image" content="https://skt329.github.io/assets/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Saurabh Tiwari, Forward Deployed Engineer at NeoAistriq">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Saurabh Tiwari, Forward Deployed Engineer">
-<meta name="twitter:description" content="I build AI agents, RAG pipelines and voice agents, and get them into production.">
-<meta name="twitter:image" content="https://skt329.github.io/assets/og-image.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Saurabh Tiwari","url":"https://skt329.github.io/","image":"https://skt329.github.io/assets/avatar.jpg","jobTitle":"Forward Deployed Engineer","worksFor":{"@type":"Organization","name":"NeoAistriq"},"address":{"@type":"PostalAddress","addressLocality":"Noida","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"email":"mailto:st108113@gmail.com","knowsAbout":["AI agents","RAG pipelines","LLM integration","MCP","Voice AI","Semantic memory","Next.js","Python","TypeScript"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Babasaheb Bhimrao Ambedkar University"},{"@type":"CollegeOrUniversity","name":"Ram Manohar Lohia Awadh University"}],"sameAs":["https://www.linkedin.com/in/saurabht0","https://github.com/Skt329","https://www.npmjs.com/package/semantic-recall"]}
 </script>
@@ -50,7 +53,8 @@
 --shadow:light-dark(0 1px 0 #e3dacc,0 1px 0 #3d3d3a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px}
+html{scroll-padding-top:80px;overflow-x:clip}
+img,svg{max-width:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.015em}
 h2{font-size:clamp(32px,4.2vw,48px);max-width:18ch}
@@ -66,7 +70,7 @@ code,.mono{font-family:"Geist Mono",ui-monospace,monospace}
 header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);transition:box-shadow .3s}
 header.scrolled{box-shadow:var(--shadow)}
 header .wrap{display:flex;align-items:center;gap:20px;min-height:66px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;margin-right:auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;margin-right:auto;white-space:nowrap}
 .brand svg{width:30px;height:30px}
 nav{display:flex;gap:2px}
 nav a{text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:999px;font-size:15px;transition:color .2s,background .2s}
@@ -76,10 +80,29 @@ nav a:hover,nav a.on{color:var(--ink);background:var(--panel)}
 .btn.dark{background:var(--ink);color:var(--bg)}
 .btn.dark:hover{background:var(--clay);border-color:var(--clay);color:#fff}
 .btn svg.i{width:18px;height:18px}
-@media(max-width:720px){nav{display:none}header .btn{min-height:40px;padding:0 14px}}
+.menu{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);place-items:center;cursor:pointer}
+.menu svg.i{width:20px;height:20px}
+.menu .x{display:none}
+.menu[aria-expanded=true] .x{display:block}.menu[aria-expanded=true] .o{display:none}
+.sheet{display:none}
+@media(max-width:860px){
+ nav{display:none}
+ .menu{display:grid}
+ header .wrap{gap:10px}
+ header .btn{min-height:44px;padding:0 16px}
+ .sheet{position:fixed;inset:66px 0 auto 0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px clamp(18px,4vw,40px) 20px;box-shadow:0 24px 40px -28px rgba(20,20,19,.45);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+ .sheet.open{display:block;opacity:1;transform:none;visibility:visible}
+ .sheet{display:block}
+ .sheet a{display:flex;align-items:center;gap:12px;min-height:52px;font:500 20px Newsreader,Georgia,serif;text-decoration:none;border-bottom:1px solid var(--line)}
+ .sheet a:last-child{border-bottom:0}
+ .sheet a svg.i{color:var(--clay-ink)}
+ .sheet .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+ .sheet .row2 a{justify-content:center;border:1px solid var(--line);border-radius:999px;font:500 15px Geist,sans-serif;min-height:48px}
+}
+@media(max-width:400px){header .btn.dark{width:44px;padding:0;justify-content:center}header .btn.dark span.long{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,96px)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(28px,6vw,80px) clamp(48px,7vw,96px)}
 .tag{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border:1px solid var(--line);border-radius:999px;font-size:14px;color:var(--soft);background:var(--card)}
 .tag img,.tag .mono-av{width:28px;height:28px;border-radius:50%;object-fit:cover}
 .mono-av{display:grid;place-items:center;background:var(--clay);color:#fff;font:600 12px Geist,sans-serif}
@@ -174,12 +197,6 @@ section{padding:clamp(64px,9vw,120px) 0}
 @media(max-width:560px){.minor{grid-template-columns:minmax(0,1fr)}}
 
 /* journey */
-.journey{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
-.role{background:var(--card);border-radius:22px;border:1px solid var(--line);padding:26px;position:sticky;top:96px}
-.role .ph{margin-bottom:16px}
-.role ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
-.role li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:15.5px;color:var(--soft)}
-.role li svg.i{width:20px;height:20px;color:var(--clay-ink);margin-top:2px}
 .tl{list-style:none;margin:0;padding:0;position:relative}
 .tl::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .tl .fill{position:absolute;left:11px;top:8px;width:2px;background:var(--clay);height:0;transition:height .2s linear}
@@ -188,7 +205,6 @@ section{padding:clamp(64px,9vw,120px) 0}
 .tl li.lit::before{border-color:var(--clay);background:var(--clay)}
 .tl time{font-size:13px;color:var(--soft);display:block}
 .tl b{font-weight:500;font-size:16px}
-@media(max-width:860px){.journey{grid-template-columns:minmax(0,1fr)}.role{position:static}}
 
 /* toolkit */
 .kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -205,19 +221,14 @@ section{padding:clamp(64px,9vw,120px) 0}
 .cert{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:transform .3s,border-color .3s}
 .cert:hover{transform:translateY(-3px) rotate(-.4deg);border-color:var(--soft)}
 .badge{width:64px;height:72px}
+@media(max-width:560px){.certs{grid-template-columns:minmax(0,1fr);gap:10px}.cert{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:14px;row-gap:2px;align-items:center;padding:14px 16px}.cert .badge{grid-row:span 2;width:46px;height:52px}.cert small{margin-top:0}}
 .cert b{font-weight:600;font-size:15.5px;line-height:1.3}
 .cert small{color:var(--soft);font-size:13px;margin-top:auto;display:flex;justify-content:space-between;gap:8px}
 .cert small u{text-decoration:none;color:var(--clay-ink);font-weight:500}
-.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
-.edu div{display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:18px;border:1px dashed var(--line)}
-.edu svg.i{color:var(--clay-ink);width:26px;height:26px}
-.edu b{display:block;font:500 20px Newsreader,serif}
-.edu span{color:var(--soft);font-size:14px}
-@media(max-width:620px){.edu{grid-template-columns:minmax(0,1fr)}}
 
 /* contact */
 .contact{background:var(--ink);color:var(--bg);border-radius:28px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end;position:relative;overflow:hidden}
-.contact h2{max-width:14ch;color:var(--bg)}
+.contact h2{max-width:14ch;color:var(--bg);margin-bottom:16px}
 .contact p{opacity:.75;max-width:44ch}
 .contact .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .contact .btn{border-color:var(--bg);color:var(--bg)}
@@ -228,6 +239,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .contact .social a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent);transition:background .2s,color .2s}
 .contact .social a:hover{background:var(--bg);color:var(--ink)}
 .contact .orbit{position:absolute;right:-80px;top:-80px;width:320px;height:320px;opacity:.18;pointer-events:none}
+@media(max-width:780px){.contact .orbit{right:-140px;top:-140px}}
 @media(max-width:780px){.contact{grid-template-columns:minmax(0,1fr)}.contact .social{justify-content:flex-start}}
 footer{padding:28px 0 40px;color:var(--soft);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
@@ -249,7 +261,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .xp li{padding-bottom:18px}
 .xp>li::before{top:26px}
 .xcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
-.xcard .ph{flex-wrap:wrap}
+.xcard .ph{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center}
+@media(max-width:560px){.xcard{padding:18px}.xcard .ph{grid-template-columns:44px minmax(0,1fr)}.xcard .pic{width:44px;height:44px;border-radius:12px}.xcard h3{font-size:21px}.now-tag{grid-column:2;justify-self:start}}
 .xcard h3{font-size:24px}
 .xcard p{color:var(--soft);margin:12px 0 0;font-size:15.5px}
 .xcard p a{color:var(--clay-ink);font-weight:500}
@@ -259,20 +272,22 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .xcard li::before{display:none}
 .xcard li svg.i{width:20px;height:20px;color:var(--clay-ink);margin-top:2px}
 .xcard.now{border-color:color-mix(in srgb,var(--clay) 45%,var(--line))}
-.now-tag{margin-left:auto;display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--olive);font-weight:500}
+.now-tag{justify-self:end;display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--olive);font-weight:500}
 .xcard.edu-c{padding:16px 22px}
 .xcard.edu-c h3{font-size:20px}
 /* profile cards */
 .profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
-.prof{display:flex;align-items:center;gap:16px;padding:20px;border-radius:22px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:transform .3s,border-color .3s}
+.prof{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:16px;padding:20px;border-radius:22px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:transform .3s,border-color .3s}
 .prof:hover{transform:translateY(-3px);border-color:var(--soft)}
-.prof img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
-.prof .gh{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);flex:none}
+.prof img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.prof .gh{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg)}
 .prof b{display:block;font-weight:600}
 .prof span{color:var(--soft);font-size:14px;line-height:1.45;display:block}
-.prof em{margin-left:auto;font-style:normal;display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:14.5px;color:var(--clay-ink);white-space:nowrap}
+.prof em{font-style:normal;display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:14.5px;color:var(--clay-ink);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:8px 14px;transition:background .2s,color .2s}
+.prof:hover em{background:var(--clay);border-color:var(--clay);color:#fff}
 .prof em svg.i{width:18px;height:18px}
-@media(max-width:820px){.profiles{grid-template-columns:minmax(0,1fr)}.prof{flex-wrap:wrap}.prof em{margin-left:0}}
+@media(max-width:1100px){.prof{grid-template-columns:56px minmax(0,1fr);align-items:start}.prof em{grid-column:2;justify-self:start}}
+@media(max-width:820px){.profiles{grid-template-columns:minmax(0,1fr)}}
 /* motion */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -330,6 +345,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  <symbol id="i-server" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></symbol>
  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M4 20 13 11M15 3a5 5 0 0 0-4 7l1 1a5 5 0 0 0 7-4l-3 1-2-2 1-3Z"/></symbol>
  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+ <symbol id="i-bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
  <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 6V4h16v2M12 4v16M9 20h6"/></symbol>
 </svg>
 
@@ -345,8 +362,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <a href="https://www.linkedin.com/in/saurabht0" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-in"/></svg></a>
   <a href="https://github.com/Skt329" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-gh"/></svg></a>
  </div>
- <a class="btn dark" href="https://drive.google.com/uc?export=download&id=1XVWXvlxU5R8PVge5lEtQM27rHmyn9sS7"><svg class="i"><use href="#i-down"/></svg>Resume</a>
-</div></header>
+ <a class="btn dark" href="https://drive.google.com/uc?export=download&id=1XVWXvlxU5R8PVge5lEtQM27rHmyn9sS7"><svg class="i"><use href="#i-down"/></svg><span class="long">Resume</span></a>
+ <button class="menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><svg class="i o"><use href="#i-bars"/></svg><svg class="i x"><use href="#i-close"/></svg></button>
+</div>
+<div class="sheet" id="sheet">
+ <a href="#approach">Approach</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#certs">Certifications</a><a href="#contact">Contact</a>
+ <div class="row2"><a href="https://www.linkedin.com/in/saurabht0" target="_blank" rel="noopener"><svg class="i"><use href="#i-in"/></svg>LinkedIn</a><a href="https://github.com/Skt329" target="_blank" rel="noopener"><svg class="i"><use href="#i-gh"/></svg>GitHub</a></div>
+</div>
+</header>
 
 <main id="top">
 <div class="wrap hero">
@@ -592,15 +615,28 @@ const kit=[['AI and LLMs','bot',['OpenAI API','Azure OpenAI','Gemini','LangChain
 $('kitgrid').innerHTML=kit.map(([h,i,l])=>`<div class="rv"><h3>${ico(i)}${esc(h)}</h3><ul>${l.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`).join('');
 
 /* certs: a drawn badge per issuer colour, no company logos */
-const LI='https://www.linkedin.com/in/saurabht0/details/certifications/';
-const iss={OpenAI:'#141413',ElevenLabs:'#5f7445',Anthropic:'#d97757',LangChain:'#3f6f9f'};
+const iss={OpenAI:'#6b6a65',ElevenLabs:'#5f7445',Anthropic:'#d97757',LangChain:'#3f6f9f'};
 const certs=[
- ['OpenAI Technical Practitioner','OpenAI','Dec 2026',LI],['API Deployment Practitioner','OpenAI','Dec 2026',LI],['Codex Deployment Practitioner','OpenAI','Dec 2026',LI],['Consultative Solutions Practitioner','OpenAI','Dec 2026',LI],
- ['ElevenAgents Certified Partner Deployment Engineer','ElevenLabs','Dec 2026',LI],['Partner GTM Foundations','ElevenLabs','Dec 2026',LI],
- ['Building with the Claude API','Anthropic','Mar 2026','http://verify.skilljar.com/c/um2f65d8wfp2'],['Claude Code in Action','Anthropic','Mar 2026','http://verify.skilljar.com/c/48vf53o95jzm'],['Claude 101','Anthropic','Mar 2026',LI],['Introduction to Agent Skills','Anthropic','Mar 2026',LI],
+ ['OpenAI Technical Practitioner','OpenAI','Dec 2026','https://oaipartnernetwork.credential.net/b4619732-55ed-44ca-a8df-aed53be312a2'],
+ ['API Deployment Practitioner','OpenAI','Dec 2026','https://oaipartnernetwork.credential.net/23dce17d-f68e-494b-866b-7980254a83df'],
+ ['Codex Deployment Practitioner','OpenAI','Dec 2026','https://oaipartnernetwork.credential.net/14c9c8eb-5765-4c77-8f2d-5142cf3702e5'],
+ ['Consultative Solutions Practitioner','OpenAI','Dec 2026','https://oaipartnernetwork.credential.net/bdb92d4b-4d0a-40e2-ab69-439fa56b3323'],
+ ['ElevenAgents Certified Partner Deployment Engineer','ElevenLabs','Dec 2026','https://credsverse.com/credentials/344e31d4-4302-4d20-bf45-e5bb090fb931?preview=1'],
+ ['Partner GTM Foundations','ElevenLabs','Dec 2026','https://academy.elevenlabs.io/certificate/AbSuzgQT9A'],
+ ['Building with the Claude API','Anthropic','Mar 2026','https://academy.claude.com/verify/95c8b638be0b80af14ab63f49b728491'],
+ ['Claude Code in Action','Anthropic','Mar 2026','https://academy.claude.com/verify/d3a1dff4afc7284debef55aade341376'],
+ ['Claude 101','Anthropic','Mar 2026','https://academy.claude.com/verify/e763257f267800642f9b3b95d5103022'],
+ ['Introduction to Agent Skills','Anthropic','Mar 2026','https://academy.claude.com/verify/b3125b8422d8849fc2006d84f22e5d2d'],
  ['Introduction to LangChain','LangChain','Mar 2026','https://academy.langchain.com/certificates/2kllefhgct']];
 const badge=c=>`<svg class="badge" viewBox="0 0 64 72" aria-hidden="true"><path d="M20 44 14 70l18-8 18 8-6-26" fill="${c}" opacity=".35"/><circle cx="32" cy="28" r="26" fill="${c}"/><circle cx="32" cy="28" r="20" fill="none" stroke="#faf9f5" stroke-width="1.5" stroke-dasharray="2 3"/><path d="m23 28 6 6 12-12" fill="none" stroke="#faf9f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
-$('certgrid').innerHTML=certs.map(([n,i,d,u])=>`<a class="cert rv" ${ext(u)}>${badge(iss[i])}<b>${esc(n)}</b><small><span>${esc(i)}, ${esc(d)}</span><u>${u===LI?'View':'Verify'}</u></small></a>`).join('');
+$('certgrid').innerHTML=certs.map(([n,i,d,u])=>`<a class="cert rv" ${ext(u)}>${badge(iss[i])}<b>${esc(n)}</b><small><span>${esc(i)}, ${esc(d)}</span><u>Verify</u></small></a>`).join('');
+
+/* phone menu */
+{const b=$('menu'),sh=$('sheet');const set=o=>{b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');sh.classList.toggle('open',o)};
+ b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+ sh.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+ addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+ matchMedia('(min-width: 861px)').addEventListener('change',e=>{if(e.matches)set(false)});}
 
 /* copy email */
 $('copy').addEventListener('click',async()=>{
