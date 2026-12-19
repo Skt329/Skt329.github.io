@@ -37,7 +37,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#faf9f5,#1f1e1d);
@@ -58,6 +58,8 @@ img,svg{max-width:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.015em}
 h2{font-size:clamp(32px,4.2vw,48px);max-width:18ch}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--clay-ink);letter-spacing:-.01em}
+.contact h2 em{color:light-dark(#e8946f,#b0502f)}
 h3{font-size:24px}
 p{margin:0 0 1em}
 a{color:inherit}
@@ -375,7 +377,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <div class="wrap hero">
  <div class="rv">
   <span class="tag"><img src="assets/avatar.jpg" alt="" width="28" height="28" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mono-av',textContent:'ST'}))">Forward Deployed Engineer at NeoAistriq</span>
-  <h1>I build AI agents and get them into production.</h1>
+  <h1>I build AI agents and get them into <em>production.</em></h1>
   <p class="lede">Agents, RAG pipelines, semantic memory and voice agents. I work with the people who will use them, and I measure what they cost to run.</p>
   <div class="cta">
    <a class="btn dark big" href="https://drive.google.com/uc?export=download&id=1XVWXvlxU5R8PVge5lEtQM27rHmyn9sS7"><svg class="i"><use href="#i-down"/></svg>Download resume</a>
@@ -397,7 +399,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 </div>
 
 <section id="approach" class="alt"><div class="wrap">
- <div class="sh rv"><h2>How I build agents people can trust</h2><p>Three habits run through everything I ship, from side projects to customer deployments.</p></div>
+ <div class="sh rv"><h2>How I build agents people can <em>trust</em></h2><p>Three habits run through everything I ship, from side projects to customer deployments.</p></div>
  <div class="prin">
   <article class="rv">
    <div class="art draw"><svg viewBox="0 0 200 120" fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"><rect x="40" y="18" width="120" height="84" rx="10"/><path d="M58 42h12M58 60h12M58 78h12" stroke="var(--clay)"/><path d="M80 42h56M80 60h44M80 78h50"/></svg></div>
@@ -472,7 +474,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  <div class="contact rv">
   <svg class="orbit" viewBox="0 0 320 320" aria-hidden="true" fill="none" stroke="#faf9f5" stroke-width="1.5"><g><circle cx="160" cy="160" r="70"/><circle cx="160" cy="160" r="120"/><circle cx="160" cy="40" r="6" fill="#d97757" stroke="none"/><circle cx="230" cy="160" r="5" fill="#faf9f5" stroke="none"/><circle cx="60" cy="230" r="4" fill="#faf9f5" stroke="none"/></g></svg>
   <div>
-   <h2>Building something with agents? Let's talk.</h2>
+   <h2>Building something with agents? Let's <em>talk.</em></h2>
    <p>I'm happy to hear about AI engineer and forward deployed roles, or a problem you want an agent to solve.</p>
    <a class="mail" href="mailto:st108113@gmail.com">st108113@gmail.com</a>
    <div class="row" style="margin-top:20px">
