@@ -3,25 +3,26 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
-
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
-      - name: Install Node
-        uses: actions/setup-node@v3
-        with:
-          node-version: 18
-
-      - run: npm install
-      - run: npm run build
+      # The site is plain HTML, CSS and JavaScript, so there is no build step.
+      # Copy only the public files, so the Resume source and README stay out.
+      - name: Collect site files
+        run: |
+          mkdir _site
+          cp -r index.html 404.html favicon.ico robots.txt sitemap.xml site.webmanifest assets _site/
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          keep_files: false  # optional
+          publish_dir: ./_site

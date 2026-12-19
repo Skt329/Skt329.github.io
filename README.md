@@ -1,50 +1,30 @@
-# Portfolio Website
+# skt329.github.io
 
-A modern, responsive portfolio website featuring a stunning "Glassmorphism + Neon" dark theme. Built to showcase projects, skills, and education with an immersive user experience.
+The personal portfolio of Saurabh Tiwari, a Forward Deployed Engineer who builds AI agents, RAG pipelines and voice agents.
 
-## ✨ Features
+Live at [skt329.github.io](https://skt329.github.io).
 
--   **Modern UI**: Sleek Glassmorphism design with neon accents.
--   **Dark Mode**: Optimized for visual comfort and style.
--   **Interactive Animations**: Powered by Framer Motion for smooth transitions and engaging effects.
--   **Responsive Design**: Fully responsive layout that looks great on all devices.
+## What's in it
 
-## 🛠️ Tech Stack
+The site is one page written in plain HTML, CSS and JavaScript, with no framework and no build step.
 
--   **Frontend**: [React](https://reactjs.org/)
--   **Language**: [TypeScript](https://www.typescriptlang.org/)
--   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
--   **Animations**: [Framer Motion](https://www.framer.com/motion/)
--   **Build Tool**: [Vite](https://vitejs.dev/)
--   **UI Components**: [shadcn/ui](https://ui.shadcn.com/)
+- `index.html` holds the whole page: styles, icons, content and scripts.
+- `assets/` holds the photo, the site icons and the image that link previews show.
+- `404.html` is the page GitHub Pages shows for an unknown address.
+- `site.webmanifest`, `robots.txt` and `sitemap.xml` help browsers and search engines.
 
-## 🚀 Getting Started
+Most content lives in small arrays near the end of `index.html`: `projects`, `minor`, `kit`, `certs` and `scenes`. To add a project or a certification, add an entry there.
 
-To get a local copy up and running, follow these simple steps.
+## Run it locally
 
-### Prerequisites
+Any static file server works. For example:
 
-Ensure you have Node.js installed.
+```sh
+python3 -m http.server 8000
+```
 
-### Installation
+Then open http://localhost:8000.
 
-1.  Clone the repository:
-    ```sh
-    git clone <YOUR_GIT_URL>
-    ```
-2.  Navigate to the project directory:
-    ```sh
-    cd Portfolio
-    ```
-3.  Install dependencies:
-    ```sh
-    npm install
-    ```
-4.  Start the development server:
-    ```sh
-    npm run dev
-    ```
+## Deploy
 
-## 📝 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
+Every push to `main` runs `.github/workflows/deploy.yml`. It copies the public files to the `gh-pages` branch, and GitHub Pages serves them.

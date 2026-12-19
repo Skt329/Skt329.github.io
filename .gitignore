@@ -1,28 +1,7 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-.skill/portfolio-website-skill/SKILL.md
-.skill/portfolio-website-skill/references/animation-library.md
-.skill/portfolio-website-skill/references/color-palettes.md
-.skill/portfolio-website-skill/references/section-copy-templates.md
+.vscode/
+.idea/
+_site/
+node_modules/
+*.log
+.skill/
