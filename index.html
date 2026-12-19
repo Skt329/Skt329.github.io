@@ -1,90 +1,402 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Saurabh Tiwari — AI Engineer | Agentic Systems & LLM Integration</title>
-    <meta name="description" content="Saurabh Tiwari is an AI Engineer based in Bengaluru, India. Specializes in agentic AI systems, RAG pipelines, LLM integration, and full-stack development. Built 6+ production AI apps including NeutriAI and semantic-recall npm package." />
-    <meta name="keywords" content="Saurabh Tiwari, AI Engineer, Agentic AI, LLM Engineer, RAG pipeline, MCP integration, React developer, Next.js, Python AI, Bengaluru, India, portfolio, semantic-recall, NeutriAI, ContextAI" />
-    <meta name="author" content="Saurabh Tiwari" />
-    <meta name="robots" content="index, follow" />
-    <meta name="theme-color" content="#0d0d1a" />
-    <link rel="canonical" href="https://skt329.github.io" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saurabh Tiwari, AI engineer</title>
+<meta name="description" content="Saurabh Tiwari is a Forward Deployed Engineer at NeoAistriq who builds AI agents, RAG pipelines, semantic memory and voice agents, and ships them. Projects include NeutriAI, semantic-recall, Synth News and the senior-engineer Claude Code plugin.">
+<meta name="keywords" content="Saurabh Tiwari, AI Engineer, Forward Deployed Engineer, Agentic AI, LLM Engineer, RAG pipeline, MCP, Voice AI, ElevenLabs, OpenAI, Next.js, Python, TypeScript, portfolio, semantic-recall, NeutriAI, ContextAI, senior-engineer">
+<meta name="author" content="Saurabh Tiwari">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://skt329.github.io">
+<link rel="icon" href="/favicon.ico">
+<meta name="google-site-verification" content="aMv4THBog1OsvEqPcp_NwkxnC7T1Y8tkPXWa5O9g6EA">
+<meta property="og:title" content="Saurabh Tiwari, AI engineer">
+<meta property="og:description" content="Forward Deployed Engineer building AI agents, RAG pipelines and voice agents that ship.">
+<meta property="og:url" content="https://skt329.github.io">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Saurabh Tiwari">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Saurabh Tiwari, AI engineer">
+<meta name="twitter:description" content="Forward Deployed Engineer building AI agents, RAG pipelines and voice agents that ship.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Saurabh Tiwari","url":"https://skt329.github.io","jobTitle":"Forward Deployed Engineer","worksFor":{"@type":"Organization","name":"NeoAistriq"},"address":{"@type":"PostalAddress","addressLocality":"Noida","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"email":"st108113@gmail.com","knowsAbout":["Agentic AI","RAG pipelines","LLM integration","MCP","Voice AI","Next.js","Python","TypeScript","Vector databases"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Babasaheb Bhimrao Ambedkar University"},"sameAs":["https://github.com/Skt329","https://www.linkedin.com/in/saurabht0","https://www.npmjs.com/package/semantic-recall"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1217);
+--ink:light-dark(#10131a,#e9ebf0);
+--soft:light-dark(#4a5060,#a7adbb);
+--rule:light-dark(#d9dce3,#2a2f3a);
+--tint:light-dark(#f4f6f9,#161a22);
+--red:light-dark(#c1121f,#ff5d66);
+--blue:light-dark(#0b4f8a,#6fb0ee)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Literata,Georgia,serif;font-optical-sizing:auto;overflow-x:clip}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3{font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,44px);max-width:20ch}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 
-    <!-- Google Search Console Verification -->
-    <meta name="google-site-verification" content="aMv4THBog1OsvEqPcp_NwkxnC7T1Y8tkPXWa5O9g6EA" />
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+header .wrap{display:flex;align-items:center;gap:24px;min-height:60px;flex-wrap:wrap}
+header .me{font-weight:600;color:var(--ink);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--soft);text-decoration:none;padding:10px 10px;font-size:15px}
+nav a:hover{color:var(--ink)}
+@media(max-width:640px){nav a.opt{display:none}}
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Saurabh Tiwari — AI Engineer | Agentic Systems & LLM Integration" />
-    <meta property="og:description" content="AI Engineer building production-grade agentic systems, RAG pipelines, and MCP integrations. 6+ shipped apps. Open to opportunities." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://skt329.github.io" />
-    <meta property="og:image" content="https://skt329.github.io/og-image.png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="Saurabh Tiwari Portfolio" />
-    <meta property="og:locale" content="en_IN" />
+/* hero plate */
+.plate{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding:clamp(28px,5vw,64px) 0 40px;align-items:center}
+.fig{position:relative;aspect-ratio:1/0.86;border:1px solid var(--rule);background:var(--tint)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig .ln{stroke:var(--ink);stroke-width:1;fill:none;vector-effect:non-scaling-stroke}
+.fig .lead{stroke:var(--soft);stroke-width:1;stroke-dasharray:2 3;fill:none;vector-effect:non-scaling-stroke}
+.fig .loop{stroke:var(--red);stroke-width:2;fill:none;vector-effect:non-scaling-stroke}
+.fig .node{fill:var(--bg);stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.fig .core{fill:light-dark(#0b4f8a,#1d5fa0)}
+.fig .dot{fill:var(--red)}
+.call{position:absolute;width:29%;font-size:13.5px;line-height:1.35}
+.call b{display:block;font-size:15px;color:var(--ink)}
+.call a{color:var(--red);text-decoration:none;font-style:italic}
+.call a:hover{text-decoration:underline}
+.call span{color:var(--soft)}
+.c1{left:3%;top:4%}.c2{right:3%;top:4%;text-align:right}
+.c3{left:3%;top:40%}.c4{right:3%;top:40%;text-align:right}
+.c5{left:3%;bottom:4%}.c6{right:3%;bottom:4%;text-align:right}
+.core-label{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:#fff;font-size:14px;font-style:italic;pointer-events:none}
+figcaption{font-size:14px;color:var(--soft);margin-top:10px}
+figcaption i{color:var(--ink)}
+@media(max-width:760px){
+ .fig{aspect-ratio:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 16px;padding:200px 14px 16px}
+ .fig svg{inset:0 0 auto 0;height:190px}
+ .fig svg .lead{display:none}
+ .call{position:static;width:auto;text-align:left!important}
+ .core-label{display:none}
+}
+.intro h1{font-size:clamp(40px,5.4vw,64px);margin-bottom:18px}
+.intro .role{font-size:clamp(19px,2vw,22px);line-height:1.4;margin-bottom:18px}
+.intro .where{color:var(--soft);font-size:15px;margin-bottom:24px}
+.intro .open{display:inline-block;border-left:3px solid var(--red);padding:2px 0 2px 10px;font-size:15px;margin-bottom:26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--red);color:var(--red)}
+.btn.main:hover{background:var(--red);color:#fff}
+.portrait{width:76px;height:76px;border-radius:50%;-o-object-fit:cover;object-fit:cover;border:1px solid var(--rule);margin-bottom:18px;display:block}
+@media(max-width:900px){.plate{grid-template-columns:minmax(0,1fr)}.intro{order:-1}}
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Saurabh Tiwari — AI Engineer" />
-    <meta name="twitter:description" content="AI Engineer building production-grade agentic systems, RAG pipelines, and MCP integrations. 6+ shipped apps." />
-    <meta name="twitter:image" content="https://skt329.github.io/og-image.png" />
+/* sections */
+section{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--rule)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 56px;margin-bottom:40px;align-items:end}
+.head p{color:var(--soft);max-width:60ch;margin:0}
+@media(max-width:800px){.head{grid-template-columns:minmax(0,1fr)}}
 
-    <!-- Fonts: Inter (body) + Syne (headings) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+/* now */
+.now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 56px}
+.now .co{font-size:15px;color:var(--soft)}
+.now .co strong{display:block;font-size:28px;color:var(--ink);font-weight:600;line-height:1.15;margin-bottom:6px}
+.now ul{margin:0;padding-left:1.1em}
+.now li{margin-bottom:.6em}
+.now li::marker{color:var(--red)}
+@media(max-width:800px){.now{grid-template-columns:minmax(0,1fr)}}
 
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Saurabh Tiwari",
-      "url": "https://skt329.github.io",
-      "jobTitle": "AI Engineer",
-      "description": "AI Engineer specializing in agentic AI systems, RAG pipelines, LLM integration, and full-stack development. Based in Bengaluru, India.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "addressCountry": "IN"
-      },
-      "email": "st108113@gmail.com",
-      "knowsAbout": ["Agentic AI", "RAG Pipelines", "LLM Integration", "MCP", "React", "Next.js", "Python", "TypeScript", "Full-Stack Development", "Vector Databases"],
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Babashaheb Bhimrao Ambedkar University"
-      },
-      "sameAs": [
-        "https://github.com/Skt329",
-        "https://linkedin.com/in/saurabht0"
-      ],
-      "hasOccupation": {
-        "@type": "Occupation",
-        "name": "AI Engineer",
-        "occupationalCategory": "Software Development"
-      }
-    }
-    </script>
+/* projects */
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 56px;padding:36px 0;border-top:1px solid var(--rule)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj h3{font-size:clamp(26px,3vw,34px);margin-bottom:8px}
+.proj h3 a{color:var(--ink);text-decoration:none}
+.proj h3 a:hover{color:var(--red)}
+.proj .what{font-style:italic;color:var(--soft);margin-bottom:12px}
+.proj .when{font-size:14px;color:var(--soft)}
+.stack-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;padding:0;list-style:none}
+.stack-list li{font-size:13px;border:1px solid var(--rule);padding:3px 9px;color:var(--soft)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);margin-top:18px}
+.figs div{padding:12px 12px 0 0}
+.figs strong{display:block;font-size:clamp(22px,2.4vw,30px);color:var(--red);font-weight:600;line-height:1.1}
+.figs span{font-size:13px;color:var(--soft);display:block;line-height:1.35;margin-top:4px}
+@media(max-width:800px){.proj{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}}
 
-    <!-- BreadcrumbList for better search appearance -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://skt329.github.io"},
-        {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://skt329.github.io/#projects"},
-        {"@type": "ListItem", "position": 3, "name": "Skills", "item": "https://skt329.github.io/#skills"}
-      ]
-    }
-    </script>
-    <script type="module" crossorigin src="/assets/index-D4n1BEV2.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-We_76UEb.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:24px}
+.more a{display:block;text-decoration:none;color:var(--ink);padding:16px 0;border-top:1px solid var(--rule)}
+.more a:hover h4{color:var(--red)}
+.more h4{margin:0 0 4px;font-size:18px;font-weight:600}
+.more small{color:var(--soft);font-size:14px;display:block;line-height:1.45}
+.more em{color:var(--blue);font-size:13px;font-style:normal}
+@media(max-width:900px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.more{grid-template-columns:minmax(0,1fr)}}
+
+/* timeline */
+.tl{position:relative;list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:7.5em 20px minmax(0,1fr);align-items:baseline;gap:0 12px;padding:9px 0}
+.tl time{font-size:14px;color:var(--soft);text-align:right}
+.tl i{width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--blue);justify-self:center;position:relative;top:-1px}
+.tl li.big i{background:var(--red);border-color:var(--red)}
+.tl::before{content:"";position:absolute;left:calc(7.5em + 22px);top:14px;bottom:14px;width:1px;background:var(--rule)}
+.tl span{font-size:16px}
+.tl span small{color:var(--soft);font-size:14px}
+
+/* skills / certs */
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.cols h3{font-size:18px;margin-bottom:10px;color:var(--blue)}
+.cols ul{list-style:none;margin:0;padding:0}
+.cols li{padding:5px 0;border-bottom:1px solid var(--rule);font-size:15.5px}
+@media(max-width:860px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cert li{display:flex;justify-content:space-between;gap:12px}
+.cert li small{color:var(--soft);white-space:nowrap;font-size:13.5px}
+.cert li a{color:var(--ink)}
+.cert li a:hover{color:var(--red)}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:48px}
+.edu div{border-top:1px solid var(--ink);padding-top:12px}
+.edu strong{display:block;font-size:20px}
+.edu span{color:var(--soft);font-size:15px}
+@media(max-width:600px){.edu{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+footer{background:var(--ink);color:var(--bg);padding:clamp(56px,8vw,96px) 0 32px}
+footer h2{max-width:16ch;margin-bottom:18px}
+footer p{max-width:56ch;opacity:.8}
+footer a{color:var(--bg)}
+footer a:hover{color:light-dark(#ff8a91,#c1121f)}
+.mail{font-size:clamp(22px,3.4vw,36px);display:inline-block;margin:10px 0 36px;text-decoration-thickness:1px}
+.links{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
+.links small{margin-left:auto;opacity:.6}
+
+@media(prefers-reduced-motion:no-preference){
+ .loop{stroke-dasharray:6 8;animation:run 1.6s linear infinite}
+ @keyframes run{to{stroke-dashoffset:-28}}
+}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="me" href="#top">Saurabh Tiwari</a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#now" class="opt">Experience</a>
+    <a href="#certs" class="opt">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="wrap plate">
+  <figure style="margin:0">
+    <div class="fig" id="fig">
+      <svg viewBox="0 0 640 550" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <!-- leader lines from callouts to nodes -->
+        <path class="lead" d="M222 60 L252 60 L282 178"/>
+        <path class="lead" d="M418 60 L388 60 L358 178"/>
+        <path class="lead" d="M210 262 L232 275"/>
+        <path class="lead" d="M430 262 L408 275"/>
+        <path class="lead" d="M222 490 L252 490 L282 372"/>
+        <path class="lead" d="M418 490 L388 490 L358 372"/>
+        <!-- outer ring and spokes -->
+        <circle class="ln" cx="320" cy="275" r="104"/>
+        <circle class="loop" cx="320" cy="275" r="72"/>
+        <line class="ln" x1="320" y1="275" x2="282" y2="178"/>
+        <line class="ln" x1="320" y1="275" x2="358" y2="178"/>
+        <line class="ln" x1="320" y1="275" x2="232" y2="275"/>
+        <line class="ln" x1="320" y1="275" x2="408" y2="275"/>
+        <line class="ln" x1="320" y1="275" x2="282" y2="372"/>
+        <line class="ln" x1="320" y1="275" x2="358" y2="372"/>
+        <!-- nodes -->
+        <circle class="node" cx="282" cy="178" r="12"/>
+        <circle class="node" cx="358" cy="178" r="12"/>
+        <circle class="node" cx="232" cy="275" r="12"/>
+        <circle class="node" cx="408" cy="275" r="12"/>
+        <circle class="node" cx="282" cy="372" r="12"/>
+        <circle class="node" cx="358" cy="372" r="12"/>
+        <circle class="dot" cx="282" cy="178" r="4"/><circle class="dot" cx="358" cy="178" r="4"/>
+        <circle class="dot" cx="232" cy="275" r="4"/><circle class="dot" cx="408" cy="275" r="4"/>
+        <circle class="dot" cx="282" cy="372" r="4"/><circle class="dot" cx="358" cy="372" r="4"/>
+        <circle class="core" cx="320" cy="275" r="38"/>
+      </svg>
+      <div class="core-label">the model</div>
+      <div class="call c1"><b>Memory</b><a href="#p-semantic-recall">semantic-recall</a><br><span>Long-term memory for any LLM app in two lines of code.</span></div>
+      <div class="call c2"><b>Tools</b><a href="#p-neutriai">NeutriAI</a><br><span>15+ tools in one agent, and every write waits for the user.</span></div>
+      <div class="call c3"><b>Retrieval</b><a href="#p-synth-news">Synth News</a><br><span>Hybrid vector and API search at 95% lower cost.</span></div>
+      <div class="call c4"><b>Guardrails</b><a href="#p-senior-engineer">senior-engineer</a><br><span>Hooks that stop an agent from rewriting git history.</span></div>
+      <div class="call c5"><b>Local inference</b><a href="#p-audiobook-creator">Audiobook Creator</a><br><span>A 350M voice model running with no cloud at all.</span></div>
+      <div class="call c6"><b>Deployment</b><a href="#now">NeoAistriq</a><br><span>Putting agents in front of real customers.</span></div>
+    </div>
+    <figcaption><i>Fig. 1</i> The parts of an AI agent, and where I've built each one. The red ring is the loop the model runs: plan, call a tool, read the result.</figcaption>
+  </figure>
+
+  <div class="intro">
+    <img class="portrait" src="https://avatars.githubusercontent.com/u/105575931?v=4&s=200" alt="Saurabh Tiwari" width="76" height="76" onerror="this.remove()">
+    <h1>Saurabh Tiwari</h1>
+    <p class="role">Forward Deployed Engineer at NeoAistriq. I build AI agents, RAG pipelines and voice agents, and I take them from demo to production.</p>
+    <p class="where">Noida, India, working remotely</p>
+    <p class="open">Open to AI engineer and forward deployed roles.</p>
+    <div class="btns">
+      <a class="btn main" href="#work">See the work</a>
+      <a class="btn" href="https://drive.google.com/file/d/1XVWXvlxU5R8PVge5lEtQM27rHmyn9sS7/view?usp=drive_link" target="_blank" rel="noopener">Resume</a>
+      <a class="btn" href="https://github.com/Skt329" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/saurabht0" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<section id="now"><div class="wrap">
+  <div class="head">
+    <h2>Where I work now</h2>
+    <p>NeoAistriq is an OpenAI Select Partner. I joined in August 2026 as a Forward Deployed Engineer, working remotely from Noida.</p>
+  </div>
+  <div class="now">
+    <div class="co"><strong>Forward Deployed Engineer</strong>NeoAistriq, full time, Aug 2026 to now</div>
+    <ul>
+      <li>Building a video analysis tool that reads esports gameplay footage and surfaces player performance metrics and strategy insights for teams.</li>
+      <li>Developing and deploying internal AI agents that automate recurring company workflows.</li>
+      <li>Certified on the OpenAI Partner Network practitioner tracks, and as an ElevenLabs ElevenAgents Partner Deployment Engineer for customer AI deployments.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="head">
+    <h2>Selected work</h2>
+    <p>Each of these started as a problem I had myself. They're live, published or open source, and the numbers come from running them.</p>
+  </div>
+  <div id="projects"></div>
+  <h3 style="margin-top:56px">More projects</h3>
+  <div class="more" id="more"></div>
+</div></section>
+
+<section id="timeline"><div class="wrap">
+  <div class="head">
+    <h2>What I've shipped, in order</h2>
+    <p>From a college blockchain project to a job deploying agents for customers, in under three years.</p>
+  </div>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="head"><h2>Toolkit</h2><p>The tools I reach for, from React front ends and Python pipelines to vector databases and Rust desktop apps.</p></div>
+  <div class="cols" id="skillcols"></div>
+</div></section>
+
+<section id="certs"><div class="wrap">
+  <div class="head"><h2>Certifications and education</h2><p>Partner certifications from OpenAI and ElevenLabs, plus Anthropic and LangChain courses.</p></div>
+  <div class="cols cert" id="certcols"></div>
+  <div class="edu">
+    <div><strong>Master of Computer Applications</strong><span>Babasaheb Bhimrao Ambedkar University, Lucknow. Aug 2022 to May 2024</span></div>
+    <div><strong>Bachelor of Science</strong><span>Ram Manohar Lohia Awadh University, Ayodhya. Aug 2018 to May 2021</span></div>
+  </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Building something with LLMs, agents or RAG? Let's talk.</h2>
+  <p>Email is the fastest way to reach me.</p>
+  <a class="mail" href="mailto:st108113@gmail.com">st108113@gmail.com</a>
+  <div class="links">
+    <a href="https://github.com/Skt329" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/saurabht0" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.npmjs.com/package/semantic-recall" target="_blank" rel="noopener">npm</a>
+    <a href="https://drive.google.com/file/d/1XVWXvlxU5R8PVge5lEtQM27rHmyn9sS7/view?usp=drive_link" target="_blank" rel="noopener">Resume</a>
+    <small>© 2026 Saurabh Tiwari</small>
+  </div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>'p-'+s.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/-$/,'');
+
+const projects=[
+ {name:'senior-engineer',url:'https://github.com/Skt329/senior-engineer',what:'A Claude Code plugin that makes Claude work like a senior engineer',when:'Oct 2026 to now',stack:['Claude Code','Hooks','PowerShell','MIT licence'],
+  body:'Claude Code sizes each task, reads the repository first and gets your approval on a plan before it builds anything large. Its hooks refuse git commands that change history, ask before every subagent, and keep the Read tool away from .env files and keys. When the work is done, you get the commit commands to run yourself.',
+  figs:[['0','git history rewrites by the agent'],['Every','subagent needs your approval'],['Haiku and Sonnet','its own agents are pinned to'],['MIT','open source licence']]},
+ {name:'semantic-recall',url:'https://www.npmjs.com/package/semantic-recall',what:'A published npm package that gives any LLM app persistent semantic memory',when:'May 2026 to now',stack:['TypeScript','Transformers.js','SQLite-vec','npm'],
+  body:'Two lines of code add long-term memory to an LLM app. Embeddings run locally with Transformers.js in a worker thread and are stored in SQLite-vec, so there are no API keys, no Docker and no extra infrastructure.',
+  figs:[['2 lines','to add memory'],['100%','works offline'],['3','storage adapters: SQLite, Turso, Supabase'],['TTL','expiry and multi-tenancy built in']]},
+ {name:'NeutriAI',url:'https://skt329-neutri-ai.vercel.app',code:'https://github.com/Skt329/Neutri-Ai',what:'An agentic nutrition assistant that can order food on Swiggy',when:'Jan 2026 to now',stack:['Next.js','TypeScript','Azure OpenAI','Supabase','pgvector','Swiggy MCP'],
+  body:'A mobile-first PWA that logs meals from plain language, tracks the pantry, writes recipes and orders food through Swiggy MCP. Vercel AI SDK runs 15+ tools in a streaming tool-calling loop, and every write goes through a confirmation card first. Swiggy sign-in uses OAuth 2.1 with PKCE and AES-256-GCM token storage.',
+  figs:[['15+','tools in one agent'],['<2s','chat replies, with semantic memory'],['1024','dimension NVIDIA NeMo embeddings'],['0.92','cosine threshold that stops duplicate memories']]},
+ {name:'Synth News',url:'https://synthnews.vercel.app/',what:'An AI news platform that merges many sources into one story',when:'Jul 2025 to now',stack:['React','Supabase','Gemini','RAG','n8n'],
+  body:'Reads 1,000+ articles a day from 15+ publishers, clusters them with vector embeddings and writes one coherent story from many sources. A hybrid search answers most queries from vectors and the rest from news APIs, which cut monthly search cost from $10,500 to $1,380.',
+  figs:[['$5/day','to run, down from $15'],['95%','lower search cost'],['1,000+','articles a day'],['<1s','search response']]},
+ {name:'ContextAI',url:'https://github.com/Skt329/contextAI',what:'A system-wide AI assistant for Windows',when:'Apr 2026 to now',stack:['Tauri','Rust','React','FastAPI','Python','ChromaDB','BM25S'],
+  body:'A floating desktop assistant with a four-layer memory engine and hybrid RAG (ChromaDB plus BM25S, merged with reciprocal rank fusion). It types its answers straight into whatever app you are using through the Win32 API, and can run fully local with Ollama.',
+  figs:[['4 layers','of memory'],['Hybrid','vector and keyword search'],['Any app','gets the answer typed in'],['Local','runs with Ollama']]},
+ {name:'Audiobook Creator',url:'https://github.com/Skt329/pdf-audiobook',what:'Turns a PDF into an audiobook, entirely on your own machine',when:'Aug 2025 to now',stack:['Python','Chatterbox TTS','Local inference'],
+  body:'A Windows desktop app built on the open-source Chatterbox Turbo voice model. It clones a voice from a 10-second sample, splits the book into chunks you can preview and edit, and merges the result into one file.',
+  figs:[['350M','parameter voice model'],['0','cloud services'],['10s','sample to clone a voice'],['24 kHz','WAV output']]}
+];
+const more=[
+ ['Obsidian Vault Copilot','https://github.com/Skt329/obsidian-plugin','Sep 2026','Keeps an Obsidian vault as an engineering knowledge base: decisions, to-dos, standups, reports and diagrams.'],
+ ['AI Chrome Extension','https://github.com/Skt329/AI-Chrome-Extension','Mar to Jul 2025','Summarise and chat with any web page using local Ollama models. Nothing leaves the device.'],
+ ['Phoenix AI Telegram bot','https://t.me/phoenix_7ai_bot','Oct 2024 to Jan 2025','Three model providers, YouTube transcripts, SDXL images and Whisper speech to text in one bot.'],
+ ['Monopoly Deals','https://monopoly-deals.vercel.app','2025','A real-time multiplayer version of the Monopoly Deal card game.'],
+ ['Image Resizer','https://image-resizer-henna.vercel.app/','Apr to May 2025','Resize, compress and convert images in the browser.'],
+ ['BVote','https://github.com/Skt329/BVote','Feb to May 2024','Voting on Ethereum with meta-transaction relaying. I led the team.']
+];
+const timeline=[
+ ['Feb 2024','BVote, blockchain voting with my college team'],
+ ['May 2024','Finished my MCA',1],
+ ['Oct 2024','Phoenix AI Telegram bot'],
+ ['Mar 2025','AI Chrome Extension on local models'],
+ ['Apr 2025','Image Resizer'],
+ ['Jul 2025','Synth News, my first production AI platform',1],
+ ['Aug 2025','Audiobook Creator'],
+ ['Jan 2026','NeutriAI, with Swiggy ordering through MCP',1],
+ ['Mar 2026','Anthropic Claude courses and LangChain certificate'],
+ ['Apr 2026','ContextAI for Windows'],
+ ['May 2026','semantic-recall published on npm',1],
+ ['Aug 2026','Joined NeoAistriq as a Forward Deployed Engineer',1],
+ ['Sep 2026','Obsidian Vault Copilot'],
+ ['Oct 2026','senior-engineer plugin for Claude Code',1],
+ ['Dec 2026','OpenAI and ElevenLabs partner certifications']
+];
+const skills=[
+ ['AI and LLMs',['OpenAI API','Azure OpenAI','Gemini','LangChain','LangGraph','RAG','MCP','Vercel AI SDK','Hugging Face','Ollama','ElevenLabs ElevenAgents']],
+ ['Languages',['TypeScript','JavaScript','Python','Rust']],
+ ['Front end',['Next.js','React','Tailwind CSS','HTML and CSS']],
+ ['Back end',['Node.js','Express','FastAPI','REST APIs']],
+ ['Data',['PostgreSQL','Supabase','pgvector','ChromaDB','SQLite-vec','MongoDB']],
+ ['Tools',['Git','Vercel','Docker','Tauri','n8n','Claude Code','Cursor']]
+];
+const LI='https://www.linkedin.com/in/saurabht0/details/certifications/';
+const certs=[
+ ['OpenAI',[['OpenAI Technical Practitioner','Dec 2026',LI],['API Deployment Practitioner','Dec 2026',LI],['Codex Deployment Practitioner','Dec 2026',LI],['Consultative Solutions Practitioner','Dec 2026',LI]]],
+ ['ElevenLabs',[['ElevenAgents Certified Partner Deployment Engineer','Dec 2026',LI],['Partner GTM Foundations','Dec 2026',LI]]],
+ ['Anthropic and LangChain',[['Building with the Claude API','Mar 2026','http://verify.skilljar.com/c/um2f65d8wfp2'],['Claude Code in Action','Mar 2026','http://verify.skilljar.com/c/48vf53o95jzm'],['Claude 101','Mar 2026',LI],['Introduction to Agent Skills','Mar 2026',LI],['Introduction to LangChain','Mar 2026','https://academy.langchain.com/certificates/2kllefhgct']]]
+];
+const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
+
+document.getElementById('projects').innerHTML=projects.map(p=>`
+ <article class="proj" id="${slug(p.name)}">
+  <div>
+   <h3><a ${ext(p.url)}>${esc(p.name)}</a></h3>
+   <p class="what">${esc(p.what)}</p>
+   <p class="when">${esc(p.when)}${p.code?`. <a ${ext(p.code)}>Source</a>`:''}</p>
+   <ul class="stack-list">${p.stack.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+  </div>
+  <div>
+   <p>${esc(p.body)}</p>
+   <div class="figs">${p.figs.map(([a,b])=>`<div><strong>${esc(a)}</strong><span>${esc(b)}</span></div>`).join('')}</div>
+  </div>
+ </article>`).join('');
+
+document.getElementById('more').innerHTML=more.map(([n,u,d,t])=>`<a ${ext(u)}><h4>${esc(n)}</h4><small>${esc(t)}</small><em>${esc(d)}</em></a>`).join('');
+document.getElementById('tl').innerHTML=timeline.map(([d,t,b])=>`<li class="${b?'big':''}"><time>${esc(d)}</time><i></i><span>${esc(t)}</span></li>`).join('');
+document.getElementById('skillcols').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('certcols').innerHTML=certs.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map(([n,d,u])=>`<li><a ${ext(u)}>${esc(n)}</a><small>${esc(d)}</small></li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
 </html>
